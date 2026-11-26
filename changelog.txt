@@ -1,0 +1,200 @@
+2025.11.26:
+* new: deploy/notepadpp, tests, README_EN.txt: moved from `contools--notepadplusplus` project
+* new: deploy/totalcmd: moved from `tacklebar` project
+* new: license.txt: MIT license
+
+===============================================================================
+
+2026.11.18:
+* new: deploy/plugins/MultiReplace/lists/tacklebar/copy-shortcut-target-by-list.replace-DESTDIR-by-CD.mrl: regexp to find and replace shortcut destination directory by a current directory (a dot)
+
+2026.11.14:
+* refactor: tests/_testdata: test data files refactor
+
+2026.11.14:
+* new: deploy/plugins/MultiReplace/lists/contools/find-tail-white-rem-lines-with-tail-white-lines-without-last-lr.mrl: regexp to find tail `rem` lines in batch files (`.bat`, `.cmd`)
+* new: tests/_testdata/deploy/plugins/MultiReplace/lists/contools/find-tail-white-rem-lines-with-tail-white-lines-without-last-lr.mrl: test data for the regexp from `find-tail-white-rem-lines-with-tail-white-lines-without-last-lr.mrl`
+* changed: tests/README_EN.txt: readme update
+
+2026.11.06:
+* changed: scripts/python/tacklebar/libs/npplib.py: minor refactor
+
+2026.11.02:
+* fixed: scripts/python/tacklebar/libs/npplib.py: prevent regexp in `get_file_path_regex_pattern` function to match paths beginning by strings like `$'\r...`
+* new: tests/README_EN.txt: readme file for tests
+* new: tests/_testdata: test data for the code from `npplib.py`
+
+2026.06.13:
+* changed: README_EN.txt: readme update
+
+2026.06.13:
+* fixed: scripts/python/tacklebar: libs/npplib.py, toggle_readonly_flag_for_all_tabs.py, clear_readonly_flag_for_all_tabs.py: respective functions with tabs order reactivation
+* fixed: scripts/python/tacklebar: libs/npplib.py, clear_readonly_flag_for_all_tabs.py: `clear_readonly_flag_for_all_tabs` correctly clears the both attributes altogether (a tab and a file)
+* new: scripts/python/tacklebar: libs/npplib.py, set_readonly_flag_for_all_tab_files.py, clear_readonly_flag_for_all_tab_files.py: respective functions with both attributes (a tab and a file) set and clear
+* refactor: scripts/python/tacklebar: libs/npplib.py, clear_readonly_flag_for_all_tabs.py: `clear_readonly_flag_for_all_tab_files` function is renamed to indicate both attributes (a tab and a file) clear
+
+2026.06.08:
+* new: scripts/python/tacklebar: libs/npplib.py, close_altered_saved_files_activate_forward.py: `close_altered_saved_files` function and related script
+* changed: README_EN.txt: readme update
+
+2026.04.27:
+* changed: README_EN.txt: minor change
+
+2025.08.01:
+* fixed: scripts/python/tacklebar/libs/npplib.py: execution fixup
+* fixed: scripts/python/tacklebar/libs/npplib.py: `get_current_tab_text` function fixup
+* new: scripts/python/tacklebar/libs/open_new_*_from_current_tab_text_as_file_path_list.py: added file path detection beginning by an environment variable name placeholders (`%VAR%`, `$VAR`, `${VAR}`, `$(VAR)`, `$/{VAR}`)
+* new: scripts/python/tacklebar/libs/open_new_tab_from_all_file_tabs_text_as_file_path_list.py: script to search all file tabs text for file paths and print them into a new tab
+* new: scripts/python/tacklebar/libs/open_new_*_from_*_text_as_file_path_list.py: expand environment variables in whole path if a path begins by the `%VAR%` placeholder
+* new: scripts/python/tacklebar/libs/open_new_*_from_*_text_as_file_path_list.py: expand the path prefix only if a path begins by the $-variable placeholder
+* changed: scripts/python/tacklebar/libs/open_new_*_from_current_tab_text_as_file_path_list.py: improved file path detection to detect only absolute paths to reduce relative path false positives
+* changed: scripts/python/tacklebar/libs/open_new_tab_from_current_tab_text_as_file_path_list.py: add header comment with tab file path
+* changed: scripts/python/tacklebar/libs/open_new_*_from_current_tab_text_as_file_path_list.py: add file path prefix `file://` to be able to open a path by a click in a tab
+* changed: README_EN.txt: readme update
+
+2025.06.29:
+* new: deploy/plugins/MultiReplace: moved from `contools`, `tacklebar` and `tacklelib` projects
+* changed: README_EN.txt: readme update
+
+2025.06.18:
+* fixed: scripts/python/tacklebar/libs/npplib.py: execution fixup
+* new: scripts/python/tacklebar/libs/npplib.py: added `open_new_*_from_current_tab_text_as_file_path_list` functions
+* new: scripts/python/tacklebar/libs/npplib.py: `--remove_file_list_after_open` flag to remove path list file after open
+* new: scripts/python/tacklebar/open_new_*_from_current_tab_text_as_file_path_list.py: added respective scripts
+* changed: scripts/python/tacklebar/libs/npplib.py: code improvement
+* changed: README_EN.txt: readme update
+
+2025.05.20:
+* fixed: scripts/python/tacklebar/libs/npplib.py: missed to print all extra command line flags
+
+2025.05.09:
+* new: scripts/python/tacklebar/libs/npplib.py: added `close_all_npp_windows` function
+* new: scripts/python/tacklebar/close_all_npp_windows.py: added related script
+* changed: scripts/python/tacklebar/libs/npplib.py: code improvement
+* changed: README_EN.txt: readme update
+
+2025.03.25:
+* changed: README_EN.txt, README.md: readmes update
+
+2025.02.11:
+* fixed: scripts/python/tacklebar/libs/npplib.py: wrong success number of inplace opened files
+
+2025.02.03:
+* changed: README.md: github markdown blockquotes update
+
+2025.01.18:
+* changed: README_EN.txt: readme update
+
+2025.01.07:
+* changed: README.md: externals note update
+
+2025.01.07:
+* new: README.md: markdown readme file
+* new: .github/FUNDING.yml: shared donate link
+
+2024.12.06:
+* new: scripts/python/tacklebar/libs/npplib.py: added `close_all_*_files*` functions
+* new: scripts/python/tacklebar: reopen_all_*_files_activate_forward.py, close_all_*_files_activate_forward.py: added related scripts
+* changed: scripts/python/tacklebar/reopen_all_files_activate_forward.py: removed as less reliable
+* changed: scripts/python/tacklebar/libs/npplib.py: `reopen_all_files` does not reopen by default unsaved or edited files
+* changed: scripts/python/tacklebar/libs/npplib.py: minor improvements
+* changed: README_EN.txt: readme update
+* changed: TODO.txt: todo update
+
+2024.06.22:
+* changed: TODO.txt: todo update
+
+2024.06.18:
+* changed: scripts/python/startup.py: content of `tacklebar` directory moved into `scripts` subdirectory to be able to put `contools--notepadplusplus` repository root files into `tacklebar` directory
+
+2024.05.24:
+* new: scripts/python/tacklebar: undo_all_files.py, redo_all_files.py: scripts to undo/redo in all opened file tabs
+* changed: README_EN.txt: readme update
+
+2024.05.21:
+* changed: scripts/python/tacklebar/reactivate_all_files_*.py: by default avoid current tab activation at last
+
+2024.05.04:
+* new: scripts/python/tacklebar/reopen_all_files_activate_forward.py: reopen all files with file tabs forward activation
+* new: scripts/python/tacklebar/reactivate_all_files_*.py: reactivate opened file tabs scripts
+* changed: README_EN.txt: readme update
+
+2024.04.26:
+* changed: license.txt: copyright year as project born year
+
+2024.03.14:
+* new: TODO.txt: todo file
+* changed: README_EN.txt: readme update
+
+2024.01.23:
+* changed: scripts/python: moved from `contools` project
+* changed: README_EN.txt: readme update
+
+===============================================================================
+
+2024.01.23:
+* fixed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts: execution fixup for python 3.12.1
+* changed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/README_EN.txt: readme update
+
+2024.01.12:
+* fixed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts: execution fixup for python 3.12.1
+
+2024.01.12:
+* fixed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts: execution fixup for python 3.12.1
+* changed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/README_EN.txt: readme update
+
+2023.11.14:
+* changed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/README_EN.txt: readme update
+
+2023.10.13:
+* fixed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: files open instability in append mode by switching to new default implementation
+* new: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: new default append mode implementation through the WM_COPYDATA message usage and better instances filter out to send message, added `-z -append_by_child_instance` command line options to fall back to previous implementation
+* changed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/README_EN.txt: readme update
+* refactor: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: `-z -restore_single_instance` options renamed to `-z -restore_if_open_inplace`
+
+2023.10.11:
+* fixed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: application hang in append mode
+* fixed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: long file path as short path open instability
+* changed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: improved tabs order stability in append mode
+
+2023.10.10:
+* new: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: added `-z -append` command line options to append files from a list file to existing instance instead of open a new instance
+* new: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: added `-z -restore_single_instance` command line options to restore instance window show state after files append
+* new: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: added `-z --child_cmdline_len_limit -z <limit>` command line options to limit maximum child instance command line length to append files
+* new: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: added `-z -no_exit_after_append` command line options to not exit the instance after files append
+* changed: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/README_EN.txt: readme update
+
+2023.10.08:
+* new: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts/tacklebar/libs/npplib.py: added `-z --open_short_path_if_gt_limit -z <max-path-len>` command line options to workaround long paths open by short path open
+* refactor: Scripts/Tools/ToolAdaptors/notepadplusplus/scripts: minor refactor
+
+2021.06.12:
+* new: Scripts/Tools/ToolAdapters/notepadplusplus: npplib.py: `--chdir` extra command line option
+* changed: Scripts/Tools/ToolAdapters/notepadplusplus: npplib.py: minor refactor
+
+2020.11.24:
+* changed: Scripts/Tools/ToolAdapters/notepadplusplus: readme update
+
+2020.11.24:
+* changed: Scripts/Tools/ToolAdapters/notepadplusplus: npplib.py: execution fixup
+
+2020.11.24:
+* changed: Scripts/Tools/ToolAdapters/notepadplusplus: most of scripts moved into tacklebar subdirectory to avoid mix with other user scripts in the PythonScript plugin
+* changed: Scripts/Tools/ToolAdapters/notepadplusplus: readme update
+
+2020.11.05:
+* fixed: Scripts/Tools/ToolAdapters/notepadplusplus: minor fixup
+* changed: Scripts/Tools/ToolAdapters/notepadplusplus: more logging
+
+2020.10.24:
+* new: Scripts/Tools/ToolAdapters/notepadplusplus: npplib.py: `process_extra_command_line` to directly open file list or reopen all opened files using notepad++ extra command line
+* changed: Scripts/Tools/ToolAdapters/notepadplusplus: startup.py: use `process_extra_command_line` function by default instead of the `reopen_all_files` function
+
+2020.08.31:
+* fixed: Scripts/Tools/ToolAdapters/notepadplusplus: npplib.py: reverse activation order before restore last active tab to retain selection order reverse to activation order
+
+2020.08.31:
+* fixed: Scripts/Tools/ToolAdapters/notepadplusplus: npplib.py: restore first active tab at the end of each tab manipulation script
+
+2020.08.31:
+* new: Scripts/Tools/ToolAdapters/notepadplusplus: notepad++ python scripts for PythonScript plugin
