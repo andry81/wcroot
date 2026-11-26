@@ -110,7 +110,8 @@ Catalog of applications, tools, modules and files included in the distribution:
 8. LINKS
 -------------------------------------------------------------------------------
 
-* [Changelog files organization](https://gist.github.com/andry81/d278e6d129ca1af326eafb67470a2ae3)
+* https://gist.github.com/andry81/d278e6d129ca1af326eafb67470a2ae3 :
+  `Changelog files organization`
 
 -------------------------------------------------------------------------------
 9. AUTHOR

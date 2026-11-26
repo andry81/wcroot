@@ -1,4 +1,7 @@
 2025.11.26:
+* changed: README_EN.txt: update
+
+2025.11.26:
 * fixed: README.md: rendering
 * changed: README_EN.txt: update
 
