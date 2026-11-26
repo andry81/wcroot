@@ -1,4 +1,8 @@
 2025.11.26:
+* fixed: README.md: rendering
+* changed: README_EN.txt: update
+
+2025.11.26:
 * new: deploy/notepadpp, tests, README_EN.txt: moved from `contools--notepadplusplus` project
 * new: deploy/totalcmd: moved from `tacklebar` project
 * new: license.txt: MIT license

@@ -41,21 +41,21 @@ Second mirror:
 -------------------------------------------------------------------------------
 4. DEPENDENCIES
 -------------------------------------------------------------------------------
-* Notepad++
+* Notepad++  
   https://github.com/notepad-plus-plus/notepad-plus-plus  
 
   Plugins:
 
-    ** Multireplace
-       https://github.com/daddel80/notepadpp-multireplace  
+    * Multireplace  
+      https://github.com/daddel80/notepadpp-multireplace  
 
-* Total Commander
+* Total Commander  
   https://www.ghisler.com  
 
   Extensions:
 
-    ** tacklebar
-       https://github.com/andry81/tacklebar  
+    * tacklebar  
+      https://github.com/andry81/tacklebar  
 
 -------------------------------------------------------------------------------
 5. CATALOG CONTENT DESCRIPTION

@@ -45,21 +45,21 @@ search, filter, merge and replace source files in working copies or source files
 
 ## <a name="dependencies">Dependencies</a>
 
-* Notepad++
+* Notepad++  
   https://github.com/notepad-plus-plus/notepad-plus-plus  
 
   Plugins:
 
-    ** Multireplace
-       https://github.com/daddel80/notepadpp-multireplace  
+    * Multireplace  
+      https://github.com/daddel80/notepadpp-multireplace  
 
-* Total Commander
+* Total Commander  
   https://www.ghisler.com  
 
   Extensions:
 
-    ** tacklebar
-       https://github.com/andry81/tacklebar  
+    * tacklebar  
+      https://github.com/andry81/tacklebar  
 
 ## <a name="copyright-and-license">Copyright and License</a>
 
