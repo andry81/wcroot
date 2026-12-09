@@ -1,14 +1,18 @@
-2025.12.01:
+2026.12.09:
+* changed: deploy/totalcmd/config/wincmd.ini: shortcuts (.lnk) search template
+* refactor: deploy/totalcmd/config/wincmd.ini: minor refactor
+
+2026.12.01:
 * changed: deploy/totalcmd/config/wincmd.ini: more Windows Batch templates
 
-2025.11.26:
+2026.11.26:
 * changed: README_EN.txt: update
 
-2025.11.26:
+2026.11.26:
 * fixed: README.md: rendering
 * changed: README_EN.txt: update
 
-2025.11.26:
+2026.11.26:
 * new: deploy/notepadpp, tests, README_EN.txt: moved from `contools--notepadplusplus` project
 * new: deploy/totalcmd: moved from `tacklebar` project
 * new: license.txt: MIT license
