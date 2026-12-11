@@ -1,3 +1,9 @@
+2026.12.11:
+* changed: deploy/totalcmd/config/wincmd.ini: search template to filter `test*` directories
+* changed: deploy/totalcmd/config/wincmd.ini: search template to find dependency quoted paths prefixed by path variations of the `%0` variable
+* changed: deploy/totalcmd/config/wincmd.ini: search template to find dependency quoted paths prefixed by a variable name matched by `[\w.@#$]+` regex
+* changed: deploy/totalcmd/config/wincmd.ini: search template to find dependency quoted paths prefixed by a variable name matched by `[\w.@#$]+` regex or path variations of the `%0` variable
+
 2026.12.09:
 * changed: deploy/totalcmd/config/wincmd.ini: shortcuts (.lnk) search template
 * refactor: deploy/totalcmd/config/wincmd.ini: minor refactor
