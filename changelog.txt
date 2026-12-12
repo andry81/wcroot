@@ -1,3 +1,12 @@
+2026.12.12:
+* fixed: deploy/notepadpp/plugins/MultiReplace/lists/bat/replace_builtins.mrl, tests/_testdata/deploy/notepadpp/plugins/MultiReplace/lists/bat/replace_builtins.csv/output.txt: regexp fixup
+* new: deploy/notepadpp/plugins/MultiReplace/lists/bat/*.mrl: conversion to new format
+* new: tests/_testdata/deploy/totalcmd/config/wincmd.ini/wcroot_search_bat_noExt_inText_prefix_path_by_var_or_builtins_0_SearchText: test data for the regexp from `wincmd.ini`
+* changed: deploy/totalcmd/config/wincmd.ini: regexp minimization and improvement
+* changed: deploy/notepadpp/plugins/MultiReplace/lists/**/*.mrl: text reformat
+* changed: deploy/notepadpp/plugins/MultiReplace/lists: bat/*.csv, totalcmd/*.csv: removed old format
+* changed: tests/README_EN.txt: more `regex101` test references
+
 2026.12.11:
 * changed: deploy/totalcmd/config/wincmd.ini: search template to filter `test*` directories
 * changed: deploy/totalcmd/config/wincmd.ini: search template to find dependency quoted paths prefixed by path variations of the `%0` variable

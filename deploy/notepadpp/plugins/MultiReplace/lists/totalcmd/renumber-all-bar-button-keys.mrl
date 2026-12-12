@@ -1,0 +1,18 @@
+[MultiReplace-Settings]
+FormatVersion=1
+SearchMode=2
+WholeWord=0
+MatchCase=0
+FormulaSupport=1
+WrapAround=0
+ReplaceAtMatches=0
+ReplaceAtMatchesEdit="1"
+OnePass=0
+Scope=0
+CSVCols="1-50"
+CSVDelim=","
+CSVQuote=""""
+Engine="Lua"
+[End]
+Selected,Find,Replace,WholeWord,MatchCase,FormulaSupport,Extended,Regex,Comments,LastModified
+1,"^(button|cmd|param|path|iconic|menu)\\d*=","init({BTTNCNT=0}); if CAP1 == ""button"" then BTTNCNT=BTTNCNT+1 end; set(CAP1..string.format(""%.0f"", BTTNCNT)..""="")",0,0,1,0,1,"",""
