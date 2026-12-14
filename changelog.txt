@@ -1,3 +1,6 @@
+2026.12.14:
+* changed: deploy/totalcmd/config/wincmd.ini: `test` directories search template improvement
+
 2026.12.12:
 * fixed: deploy/notepadpp/plugins/MultiReplace/lists/bat/replace_builtins.mrl, tests/_testdata/deploy/notepadpp/plugins/MultiReplace/lists/bat/replace_builtins.csv/output.txt: regexp fixup
 * new: deploy/notepadpp/plugins/MultiReplace/lists/bat/*.mrl: conversion to new format
