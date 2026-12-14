@@ -1,4 +1,8 @@
 2026.12.14:
+* changed: deploy/totalcmd/config/wincmd.ini: search templates to find empty directories (does not contain anything) and zero size directories (my contain zero size files or sub directories with or without zero size files)
+* changed: README_EN.txt: readme update
+
+2026.12.14:
 * changed: deploy/totalcmd/config/wincmd.ini: `test` directories search template improvement
 
 2026.12.12:

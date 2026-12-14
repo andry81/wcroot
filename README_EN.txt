@@ -1,5 +1,5 @@
 * README_EN.txt
-* 2026.11.26
+* 2026.12.14
 * wcroot
 
 1. DESCRIPTION
@@ -48,6 +48,9 @@ Second mirror:
 
     * Multireplace  
       https://github.com/daddel80/notepadpp-multireplace  
+
+    * DirSizeCalc  
+      https://www.ghisler.ch/board/viewtopic.php?t=18021  
 
 * Total Commander  
   https://www.ghisler.com  
